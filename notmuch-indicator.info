@@ -1,7 +1,7 @@
 This is notmuch-indicator.info, produced by makeinfo version 7.1.1 from
 notmuch-indicator.texi.
 
-Copyright (C) 2022-2026 Free Software Foundation, Inc.
+Copyright (C) 2022-2027 Free Software Foundation, Inc.
 
      Permission is granted to copy, distribute and/or modify this
      document under the terms of the GNU Free Documentation License,
@@ -25,7 +25,7 @@ File: notmuch-indicator.info,  Node: Top,  Next: Overview,  Up: (dir)
 notmuch-indicator: Display mode line indicator with notmuch-count output
 ************************************************************************
 
-Copyright (C) 2022-2026 Free Software Foundation, Inc.
+Copyright (C) 2022-2027 Free Software Foundation, Inc.
 
      Permission is granted to copy, distribute and/or modify this
      document under the terms of the GNU Free Documentation License,
